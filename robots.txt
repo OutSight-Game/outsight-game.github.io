@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://outsight-game.github.io/sitemap.xml
+Sitemap: https://outsight-game.github.io/sitemap.txt
